@@ -14,15 +14,12 @@ npm run dev
 ```
 
 Requires Node.js and npm. Available scripts and environment configuration are defined in `package.json` and the project source. Add any required environment variables locally; do not commit secrets.
+---
 
 ## Developer
 
-**Gad Ishimwe** — Full-Stack Developer, Rwanda.
+**Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
 
-- Portfolio: https://gadishimwe.vercel.app
-- GitHub: https://github.com/gadishiimwe
-- LinkedIn: https://www.linkedin.com/in/gad-ishimwe/
-
----
-
-Project development by **Gad Ishimwe**.
+- **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
+- **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
+- **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
